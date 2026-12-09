@@ -1,0 +1,24 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-newsletter"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Newsletters for Laravel for Rust: email groups with double opt-in, signed confirm/unsubscribe links, batched queued sending with a delivery log, UTM tagging, open tracking pixel, scheduling, webview page and broken-link checker"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-newsletter"
+keywords = ["laravel", "newsletter", "email", "mailing-list", "subscribers"]
+
+[lib]
+name = "laravel_rust_newsletter"
+
+[dependencies]
+form_urlencoded = "1"
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+pulldown-cmark = { version = "0.13", default-features = false, features = ["html"] }
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite", "minijinja"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }

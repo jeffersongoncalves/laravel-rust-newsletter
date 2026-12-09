@@ -1,0 +1,8 @@
+{% extends "newsletter::layout" %}
+
+{% block title %}{{ t.confirmed_title }}{% endblock %}
+
+{% block content %}
+    <h1 class="mb-2 text-xl font-semibold text-gray-900">{{ t.confirmed_title }}</h1>
+    <p class="text-gray-600">{{ t.confirmed_body }}</p>
+{% endblock %}

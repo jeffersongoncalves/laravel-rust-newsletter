@@ -1,0 +1,8 @@
+{% extends "newsletter::layout" %}
+
+{% block title %}{{ t.unsubscribed_title }}{% endblock %}
+
+{% block content %}
+    <h1 class="mb-2 text-xl font-semibold text-gray-900">{{ t.unsubscribed_title }}</h1>
+    <p class="text-gray-600">{{ t.unsubscribed_body }}</p>
+{% endblock %}

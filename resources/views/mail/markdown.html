@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ subject }}</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #edf2f7; font-family: -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;">
+    <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #edf2f7;">
+        <tr>
+            <td align="center" style="padding: 32px 0;">
+                <table width="570" cellpadding="0" cellspacing="0" role="presentation" style="background-color: #ffffff; border-radius: 2px;">
+                    <tr>
+                        <td style="padding: 32px; color: #3d4852; font-size: 16px; line-height: 1.5em;">
+                            {{ content | safe }}
+
+                            {% if unsubscribe_url %}
+                                <table width="100%" cellpadding="0" cellspacing="0" role="presentation" style="border-top: 1px solid #e8e5ef; margin-top: 25px; padding-top: 25px;">
+                                    <tr>
+                                        <td style="font-size: 14px; color: #b0adc5;">
+                                            <a href="{{ unsubscribe_url }}" style="color: #3869d4;">{{ t.unsubscribe }}</a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            {% endif %}
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
