@@ -2,6 +2,10 @@
 
 # Laravel Rust Newsletter
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-newsletter?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-newsletter/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-newsletter/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-newsletter/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-newsletter?style=flat-square)](LICENSE.md)
+
 Newsletters for [Laravel for Rust](https://laravel.com/rust):
 
 - email groups with double opt-in: a subscribe form and a signed (7-day) confirm link;
