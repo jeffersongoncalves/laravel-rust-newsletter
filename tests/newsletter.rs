@@ -364,8 +364,8 @@ async fn subscribe_form_validates_and_subscribes() {
         "form-off",
         &[("NEWSLETTER_SUBSCRIBE_FORM_ENABLED", "false")],
     );
-    // Only the POST route is left.
-    off.get("/newsletter/subscribe").await.assert_status(405);
+    // Only the POST route is left: laravel-rust 0.4 answers a GET there with 404, not 405.
+    off.get("/newsletter/subscribe").await.assert_status(404);
 }
 
 #[tokio::test]
